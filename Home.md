@@ -12,3 +12,5 @@ image[1].robot musician
 |-----|----|------|
 |1|dc motor|5|
 |2|servo motor|8|
+
+http://willpenman.com/teaching/armin0_img.png
